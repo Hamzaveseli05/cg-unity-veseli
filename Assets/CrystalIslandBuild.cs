@@ -25,11 +25,15 @@ public static class CrystalIslandBuild
         Directory.CreateDirectory(dir);
         PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Gzip;
         PlayerSettings.WebGL.decompressionFallback = true;
-        // Unity 6.3 + Collections 2.7.1 on Web: the engine expects the safety-check overloads,
-        // so the Collections package must be compiled with this define for the Web player.
-        PlayerSettings.SetScriptingDefineSymbols(NamedBuildTarget.WebGL, "ENABLE_UNITY_COLLECTIONS_CHECKS");
         Build(BuildTarget.WebGL, dir);
         File.WriteAllText(Path.Combine(dir, ".nojekyll"), "");
+    }
+
+    [MenuItem("Crystal Island/Clear Web Defines")]
+    public static void ClearWebDefines()
+    {
+        PlayerSettings.SetScriptingDefineSymbols(NamedBuildTarget.WebGL, "");
+        AssetDatabase.SaveAssets();
     }
 
     private static void Build(BuildTarget target, string path)
