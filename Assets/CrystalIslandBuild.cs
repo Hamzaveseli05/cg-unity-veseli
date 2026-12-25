@@ -1,6 +1,7 @@
 #if UNITY_EDITOR
 using System.IO;
 using UnityEditor;
+using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
 
@@ -24,6 +25,9 @@ public static class CrystalIslandBuild
         Directory.CreateDirectory(dir);
         PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Gzip;
         PlayerSettings.WebGL.decompressionFallback = true;
+        // Unity 6.3 + Collections 2.7.1 on Web: the engine expects the safety-check overloads,
+        // so the Collections package must be compiled with this define for the Web player.
+        PlayerSettings.SetScriptingDefineSymbols(NamedBuildTarget.WebGL, "ENABLE_UNITY_COLLECTIONS_CHECKS");
         Build(BuildTarget.WebGL, dir);
         File.WriteAllText(Path.Combine(dir, ".nojekyll"), "");
     }
