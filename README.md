@@ -8,7 +8,6 @@
 | **Course** | Computer Graphics, Winter Semester 2026/27 |
 | **Lecturer** | Asst. Amra Abazi, International Balkan University |
 | **Project type** | Game (short 3D exploration / collecting game) |
-| **Demo video** | DEMO-VIDEO-LINK |
 | **Release (Windows build)** | https://github.com/Hamzaveseli05/cg-unity-veseli/releases/tag/v1.0 |
 | **Unity version** | Unity 6.3 LTS (6000.3.31f1), URP, Forward rendering path |
 
