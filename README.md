@@ -10,7 +10,7 @@
 | **Project type** | Game (short 3D exploration / collecting game) |
 | **Demo video** | DEMO-VIDEO-LINK |
 | **Release (Windows build)** | https://github.com/Hamzaveseli05/cg-unity-veseli/releases/tag/v1.0 |
-| **Unity version** | Unity 6.3 LTS (6000.3.28f1), URP, Forward rendering path |
+| **Unity version** | Unity 6.3 LTS (6000.3.31f1), URP, Forward rendering path |
 
 ## Description
 
@@ -31,7 +31,7 @@ Crystal Island is a small 3D exploration game. The player starts on a small isla
 
 ## How to run
 
-- Open the folder in Unity Hub with **Unity 6.3 LTS (6000.3.28f1)**.
+- Open the folder in Unity Hub with **Unity 6.3 LTS (6000.3.31f1)**.
 - Open the scene `Assets/Scenes/SampleScene.unity` and press Play, then click **Play** in the menu.
 - WebGL build: menu **Crystal Island → Build WebGL (docs folder)** (writes to `docs/`, served by GitHub Pages).
 - Windows build: menu **Crystal Island → Build Windows** (writes to `Builds/Windows/`, zipped and attached to release v1.0).
